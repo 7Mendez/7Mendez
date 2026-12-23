@@ -1,11 +1,15 @@
 ![Henry Méndez — Software Engineer based in Mexico](./henry.svg)
 
-I build web applications with **Ruby on Rails, React and PostgreSQL** and write **TypeScript** tools for developers.
+I build web applications and tools for developers.
 
-### Fork & Build
-- **[blogger-connector](https://github.com/7Mendez/blogger-connector)** lets you keep writing in Google Blogger while building your own frontend. The TypeScript SDK turns Blogger into a headless CMS with zero runtime dependencies.
+<img alt="Ruby on Rails" src="https://img.shields.io/badge/Ruby%20on%20Rails-101D29?style=for-the-badge&logo=rubyonrails&logoColor=FF6B72"> <img alt="React" src="https://img.shields.io/badge/React-101D29?style=for-the-badge&logo=react&logoColor=61DAFB"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-101D29?style=for-the-badge&logo=postgresql&logoColor=8ABFE9"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-101D29?style=for-the-badge&logo=typescript&logoColor=65AAFF">
 
+## Fork & Build
 
-### Connect
+**[blogger-connector](https://github.com/7Mendez/blogger-connector)** &nbsp; · &nbsp; `TypeScript` &nbsp; · &nbsp; [Fork ↗](https://github.com/7Mendez/blogger-connector/fork)
 
-[henry.com.mx](https://henry.com.mx) · [LinkedIn](https://www.linkedin.com/in/henrymendex/)
+Write in Google Blogger and build your own frontend with a headless CMS SDK that has zero runtime dependencies.
+
+---
+
+**Connect** &nbsp; / &nbsp; [henry.com.mx ↗](https://henry.com.mx) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/henrymendex/)
