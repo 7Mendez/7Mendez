@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="1000" height="184">
+  <title>Henry Méndez — Software Engineer · Mexico</title>
+  <rect width="1000" height="184" rx="16" fill="#101d29"/>
+  <g fill="none" stroke="#6ce3ca" stroke-width="2.5" stroke-linejoin="round">
+    <path opacity="1.00" d="M651 37h95l-77 110"/>
+    <path opacity="0.95" d="M665 37h95l-77 110"/>
+    <path opacity="0.90" d="M679 37h95l-77 110"/>
+    <path opacity="0.85" d="M693 37h95l-77 110"/>
+    <path opacity="0.80" d="M707 37h95l-77 110"/>
+    <path opacity="0.75" d="M721 37h95l-77 110"/>
+    <path opacity="0.70" d="M735 37h95l-77 110"/>
+    <path opacity="0.65" d="M749 37h95l-77 110"/>
+    <path opacity="0.60" d="M763 37h95l-77 110"/>
+    <path opacity="0.55" d="M777 37h95l-77 110"/>
+    <path opacity="0.50" d="M791 37h95l-77 110"/>
+    <path opacity="0.45" d="M805 37h95l-77 110"/>
+    <path opacity="0.40" d="M819 37h95l-77 110"/>
+    <path opacity="0.35" d="M833 37h95l-77 110"/>
+    <path opacity="0.30" d="M847 37h95l-77 110"/>
+    <path opacity="0.25" d="M861 37h95l-77 110"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="42" y="91" font-size="61" font-weight="700" letter-spacing="-2" fill="#f4f8ff">Henry Méndez</text>
+    <text x="46" y="134" font-size="24" letter-spacing="1" fill="#80e8d4">Software Engineer · Mexico</text>
+  </g>
+</svg>
