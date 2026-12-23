@@ -1,31 +1,28 @@
-Hi 👋 My name is Henry Méndez
-=============================
+# Henry Méndez
 
-Software Engineer
------------------
+Software engineer based in Mexico. I build web apps with Ruby on Rails and React, mobile apps with Flutter, and tools for developers in TypeScript.
 
-* 🌍  I'm based in Mexico
-* 🖥️  See my portfolio at [henry.com.mx](http://henry.com.mx)
-* ✉️  You can contact me at [henrymendexdev@gmail.com](mailto:henrymendexdev@gmail.com)
+[Portfolio](https://henry.com.mx) · [LinkedIn](https://www.linkedin.com/in/henrymendex/) · [Email](mailto:henrymendexdev@gmail.com)
 
-### Skills
+## [Blogger Connector](https://github.com/7Mendez/blogger-connector)
 
-<p align="left">
-<a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ruby-colored.svg" width="36" height="36" alt="Ruby" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a>
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
-</p>
+Keep writing in **Google Blogger** and build your own frontend. I built this TypeScript SDK to query Blogger as a headless CMS without adding any runtime dependencies.
 
-### Socials
+For example, here’s how to fetch up to ten items from a `products` collection.
 
-<p align="left"> <a href="https://www.github.com/7Mendez" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/henrymendex" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/henrymendex" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
+```sh
+npm install blogger-connector
+```
 
---
+```ts
+import { createBloggerCMS } from "blogger-connector";
+
+const cms = createBloggerCMS({
+  apiKey: process.env.GOOGLE_API_KEY!,
+  blogId: process.env.BLOG_ID!,
+});
+
+const { data: products } = await cms.collection("products").findMany({ limit: 10 });
+```
+
+[See the full example](https://github.com/7Mendez/blogger-connector/blob/main/examples/demo.ts) · [Read the API docs](https://github.com/7Mendez/blogger-connector/blob/main/DOCS.md) · **[Fork on GitHub](https://github.com/7Mendez/blogger-connector/fork)**
